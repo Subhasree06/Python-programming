@@ -1,0 +1,8 @@
+a = int(input("Enter the first value:"))
+b = int(input("Enter the second value:"))
+print("The addition of two values is :",a+b)
+print("The subtraction of two values is :",a-b)
+print("The multiplication of two values is :",a*b)
+print("The division of two values is :",a/b)
+print("The modulus of two values is :",a%b)
+print("The floor division of two values is :",a//b)
